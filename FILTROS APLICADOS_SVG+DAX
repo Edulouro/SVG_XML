@@ -1,0 +1,18 @@
+Filtros Aplicados = 
+VAR vQtd = [Qtde Filtros Overview]
+VAR CorFonte = IF([Qtde Filtros Overview] = 0, "#F0F0F0","#D60B52")
+VAR CorIcone = IF([Qtde Filtros Overview] = 0, "#494948","#D60B52")
+
+RETURN
+"data:image/svg+xml;utf8,
+<svg width='200px' height='30px' viewBox='0 0 200 20' xmlns='http://www.w3.org/2000/svg' fill='"&CorIcone&"'>
+  <text x='0' y='17' font-family='Calibri, sans-serif' font-size='14' fill='"&CorFonte&"'>
+    Filtros Aplicados:
+  </text>
+  <text x='110' y='17' font-family='Calibri, sans-serif' font-size='16' fill='"&CorFonte&"' font-weight='bold'>"
+    &vQtd&
+  "</text>
+  <g transform='translate(135, -1) scale(1.6)'>
+    <path fill-rule='evenodd' clip-rule='evenodd' d='M15 2v1.67l-5 4.759V14H6V8.429l-5-4.76V2h14zM7 8v5h2V8l5-4.76V3H2v.24L7 8z'/>
+  </g>
+</svg>"
